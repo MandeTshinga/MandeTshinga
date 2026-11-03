@@ -1,16 +1,49 @@
-## Hi there 👋
+# Mande Tshinga
 
-<!--
-**MandeTshinga/MandeTshinga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital solutions architect, Namur, Belgium.**
 
-Here are some ideas to get you started:
+I help businesses with their digital solutions: putting AI to work, automating processes and strengthening their digital identity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Expertise
+
+- **360° e-marketing**: SEO, SEA, GEO (being cited by AI assistants)
+- **Senior webmaster**
+
+## Trainer
+
+- I teach continuing-education courses on local AI to companies: AI that runs on your own hardware, so your data stays with you
+- Trainer at IFAPME (Walloon vocational training institute) since 2023
+
+## My guiding principle
+
+**Independence, confidentiality and GDPR compliance.**
+
+## What I publish
+
+Measured, reproducible write-ups and tools drawn from my own work. The first one is coming soon.
+
+---
+
+# En français
+
+**Architecte de solutions digitales, Namur, Belgique.**
+
+J'accompagne les entreprises dans leurs solutions digitales : mise en place de l'IA, automatisation des processus et valorisation de leur identité numérique.
+
+## Expertises
+
+- **E-marketing 360°** : SEO, SEA, GEO (être cité par les assistants IA)
+- **Webmaster senior**
+
+## Formateur
+
+- Je donne des formations continues en IA locale aux entreprises
+- Formateur à l'IFAPME depuis 2023
+
+## Mon leitmotif
+
+**Indépendance, confidentialité et conformité au RGPD.**
+
+## Ce que je publie
+
+Des analyses mesurées et reproductibles, et des outils tirés de mon propre travail. Le premier arrive bientôt.
