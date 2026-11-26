@@ -20,7 +20,9 @@ I help businesses with their digital solutions: putting AI to work, automating p
 
 ## What I publish
 
-Measured, reproducible write-ups and tools drawn from my own work. The first one: [lm-context-diet](https://github.com/MandeTshinga/lm-context-diet), slim down a CLAUDE.md without silently losing rules.
+Measured, reproducible write-ups and tools drawn from my own work.
+
+- [lm-context-diet](https://github.com/MandeTshinga/lm-context-diet): slim down a CLAUDE.md without silently losing rules
 
 ---
 
@@ -46,4 +48,6 @@ J'accompagne les entreprises dans leurs solutions digitales : mise en place de l
 
 ## Ce que je publie
 
-Des analyses mesurées et reproductibles, et des outils tirés de mon propre travail. Le premier : [lm-context-diet](https://github.com/MandeTshinga/lm-context-diet), dégraisser un CLAUDE.md sans perdre de règles en silence.
+Des analyses mesurées et reproductibles, et des outils tirés de mon propre travail.
+
+- [lm-context-diet](https://github.com/MandeTshinga/lm-context-diet) : dégraisser un CLAUDE.md sans perdre de règles en silence
